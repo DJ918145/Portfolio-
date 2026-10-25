@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title description">
+  <title id="title">CineTogether watch party</title>
+  <desc id="description">A cinematic scene playing in a shared movie room with friends watching together.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#292044"/>
+      <stop offset=".55" stop-color="#542d62"/>
+      <stop offset="1" stop-color="#151723"/>
+    </linearGradient>
+    <linearGradient id="movie" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#f4a261"/>
+      <stop offset=".48" stop-color="#c65b74"/>
+      <stop offset="1" stop-color="#403b78"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#292a3a"/>
+      <stop offset="1" stop-color="#191a25"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#backdrop)"/>
+  <circle cx="655" cy="104" r="116" fill="#ed8f7b" opacity=".2" filter="url(#glow)"/>
+  <circle cx="117" cy="415" r="130" fill="#8569d6" opacity=".24" filter="url(#glow)"/>
+
+  <rect x="72" y="60" width="656" height="366" rx="24" fill="#11121b" opacity=".68" stroke="#ffffff" stroke-opacity=".2" stroke-width="2"/>
+  <rect x="91" y="79" width="618" height="328" rx="15" fill="url(#movie)"/>
+  <circle cx="570" cy="151" r="54" fill="#ffd28a" opacity=".9"/>
+  <path d="M91 280c73-63 121-46 180-96 51-43 93-23 146 10 49 30 94 9 143-31 52-43 98-26 149 17v227H91z" fill="#48395e" opacity=".86"/>
+  <path d="M91 337c83-50 133-22 212-61 60-29 109-18 165 20 51 35 135 29 241-24v135H91z" fill="#27283e"/>
+  <path d="M91 363c69-35 136-17 194-32 57-15 101-9 157 26 65 40 153 18 267-28v78H91z" fill="#1d2033"/>
+  <g fill="#ffd49a" opacity=".8">
+    <circle cx="174" cy="304" r="4"/><circle cx="218" cy="285" r="3"/><circle cx="287" cy="315" r="4"/>
+    <circle cx="391" cy="277" r="3"/><circle cx="464" cy="316" r="4"/><circle cx="653" cy="291" r="3"/>
+  </g>
+
+  <circle cx="400" cy="243" r="53" fill="#171824" opacity=".35"/>
+  <circle cx="400" cy="237" r="43" fill="#ffffff" opacity=".94"/>
+  <path d="m388 212 38 25-38 25z" fill="#714ab5"/>
+
+  <rect x="91" y="445" width="618" height="100" rx="18" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".13" stroke-width="2"/>
+  <text x="120" y="482" fill="#f6f1ff" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">CineTogether</text>
+  <text x="120" y="515" fill="#c5bfd4" font-family="Arial, Helvetica, sans-serif" font-size="17">Your movie night, together.</text>
+  <g transform="translate(480 465)">
+    <circle cx="36" cy="31" r="27" fill="#f3bb58"/>
+    <circle cx="91" cy="31" r="27" fill="#df7b9c"/>
+    <circle cx="146" cy="31" r="27" fill="#8975db"/>
+    <circle cx="36" cy="24" r="8" fill="#fff2d5"/>
+    <path d="M19 44c2-11 9-15 17-15s15 4 17 15" fill="#fff2d5"/>
+    <circle cx="91" cy="24" r="8" fill="#ffe7ef"/>
+    <path d="M74 44c2-11 9-15 17-15s15 4 17 15" fill="#ffe7ef"/>
+    <circle cx="146" cy="24" r="8" fill="#eee9ff"/>
+    <path d="M129 44c2-11 9-15 17-15s15 4 17 15" fill="#eee9ff"/>
+  </g>
+  <g fill="#f6f1ff" opacity=".85">
+    <path d="m678 119 5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z"/>
+    <path d="m130 122 4 8 9 1-6 6 2 9-9-4-8 4 2-9-7-6 9-1z" opacity=".7"/>
+  </g>
+</svg>
